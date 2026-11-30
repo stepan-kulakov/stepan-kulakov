@@ -1,18 +1,27 @@
-# Stepan Kulakov
+# Hi, I'm Stepan
 
-Robotics and Automation student at the University of Turku, Finland. I am learning Python and aiming to specialize in Computer Vision.
+## About
+
+I am an Information Technology student at the University of Turku, Finland. I am learning to build software and I am looking for a summer 2027 internship in IT.
 
 ## What I am working on
 
-- Learning Python step by step with small exercises and projects
-- Next: web basics (HTML and CSS), SQL and a simple Flask app
-- Later: OpenCV and PyTorch for Computer Vision
+- Building small Python projects and publishing them here
+- Learning web development with Flask and SQL
+- Next: a computer vision project with OpenCV
 
 ## Projects
 
-- [todo-cli](https://github.com/stepan-kulakov/todo-cli): a command-line todo list with JSON storage, input validation and a clear menu
-- [python-practice](https://github.com/stepan-kulakov/python-practice): small Python exercises such as FizzBuzz, a word counter, a temperature converter and basic statistics
+| Project | Description |
+|---|---|
+| [flask-books](https://github.com/stepan-kulakov/flask-books) | Web app for a book list: Flask, SQLite, form validation |
+| [todo-cli](https://github.com/stepan-kulakov/todo-cli) | Command-line to-do list with JSON storage |
+| [python-practice](https://github.com/stepan-kulakov/python-practice) | Small Python exercises: functions, files, statistics, SQLite |
+| [stepan-kulakov.github.io](https://stepan-kulakov.github.io) | My personal website |
 
 ## Skills
 
-Python, Git and GitHub, C programming, embedded systems basics, Linux fundamentals
+- Python, Flask, SQLite
+- Git and GitHub
+- HTML and CSS (basics)
+- C, Linux fundamentals (university courses)
