@@ -7,8 +7,8 @@ I am an Information Technology student at the University of Turku, Finland. I am
 ## What I am working on
 
 - Building small Python projects and publishing them here
-- Learning web development with Flask and SQL
-- Next: a computer vision project with OpenCV
+- Learning data analysis and computer vision with pandas and OpenCV
+- Next: image classification with a neural network
 
 ## Projects
 
@@ -21,10 +21,14 @@ I am an Information Technology student at the University of Turku, Finland. I am
 | [todo-cli](https://github.com/stepan-kulakov/todo-cli) | Command-line to-do list with JSON storage |
 | [python-practice](https://github.com/stepan-kulakov/python-practice) | Small Python exercises: functions, files, statistics, SQLite |
 | [stepan-kulakov.github.io](https://stepan-kulakov.github.io) | My personal website |
+| [opencv-basics](https://github.com/stepan-kulakov/opencv-basics) | Image processing and face detection with OpenCV |
+| [weather-data-analysis](https://github.com/stepan-kulakov/weather-data-analysis) | Weather data analysis for Turku with pandas and matplotlib |
+| [url-shortener](https://github.com/stepan-kulakov/url-shortener) | URL shortener web app with Flask and SQLite |
 
 ## Skills
 
 - Python, Flask, SQLite
+- pandas, matplotlib, OpenCV
 - Git and GitHub
 - HTML and CSS (basics)
 - C, Linux fundamentals (university courses)
