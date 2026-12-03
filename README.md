@@ -24,6 +24,7 @@ I am an Information Technology student at the University of Turku, Finland. I am
 | [opencv-basics](https://github.com/stepan-kulakov/opencv-basics) | Image processing and face detection with OpenCV |
 | [weather-data-analysis](https://github.com/stepan-kulakov/weather-data-analysis) | Weather data analysis for Turku with pandas and matplotlib |
 | [url-shortener](https://github.com/stepan-kulakov/url-shortener) | URL shortener web app with Flask and SQLite |
+| [digit-classifier](https://github.com/stepan-kulakov/digit-classifier) | Handwritten digit classification with scikit-learn (99.2% accuracy) |
 
 ## Skills
 
