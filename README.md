@@ -8,7 +8,7 @@ I am an Information Technology student at the University of Turku, Finland. I am
 
 - Building small Python projects and publishing them here
 - Learning data analysis, computer vision and machine learning with pandas, OpenCV, scikit-learn and PyTorch
-- Building web APIs and testing code automatically with pytest and GitHub Actions
+- Building web APIs and web apps and testing code automatically with pytest and GitHub Actions
 - Next: more computer vision projects
 
 ## Projects
@@ -21,6 +21,7 @@ I am an Information Technology student at the University of Turku, Finland. I am
 | [opencv-basics](https://github.com/stepan-kulakov/opencv-basics) | Image processing and face detection with OpenCV |
 | [notes-api](https://github.com/stepan-kulakov/notes-api) | REST API for notes with FastAPI and SQLite, pytest tests and GitHub Actions |
 | [url-shortener](https://github.com/stepan-kulakov/url-shortener) | URL shortener web app with Flask and SQLite |
+| [todo-web](https://github.com/stepan-kulakov/todo-web) | Task list web app in plain JavaScript, HTML and CSS ([live demo](https://stepan-kulakov.github.io/todo-web/)) |
 | [weather-data-analysis](https://github.com/stepan-kulakov/weather-data-analysis) | Weather data analysis for Turku with pandas and matplotlib |
 | [flask-books](https://github.com/stepan-kulakov/flask-books) | Web app for a book list: Flask, SQLite, form validation |
 | [expense-tracker](https://github.com/stepan-kulakov/expense-tracker) | Command-line expense tracker with SQLite, CSV export, pytest tests and GitHub Actions |
@@ -33,7 +34,7 @@ I am an Information Technology student at the University of Turku, Finland. I am
 ## Skills
 
 - Python, Flask, FastAPI, SQLite
+- JavaScript, HTML and CSS
 - pandas, matplotlib, OpenCV, scikit-learn, PyTorch, pytest
 - Git and GitHub, GitHub Actions (CI)
-- HTML and CSS (basics)
 - C, Linux fundamentals (university courses)
